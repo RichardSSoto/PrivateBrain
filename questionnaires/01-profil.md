@@ -16,6 +16,6 @@
     grande) : 1 ☐ 2 ☐ 3 ☐ 4 ☐ 5 ☐
 11. Avez-vous déjà hésité à donner des informations personnelles à un assistant en ligne ?
     ☐ Oui ☐ Non ☐ Ne sait pas
-12. Système de votre ordinateur : ☐ Windows ☐ macOS ☐ Linux
+12. Système de votre ordinateur : ☐ Windows 10 ☐ Windows 11
 13. Combien de temps a pris l'installation (application + Ollama + modèles) ? ______ min
 14. Quelque chose a-t-il bloqué pendant l'installation ? ☐ Non ☐ Oui : ____________

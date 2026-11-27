@@ -57,12 +57,12 @@ autre cours).
 
 ### T5-A — Sans l'outil
 
-En utilisant **seulement votre navigateur Web** (pas PT2026), trouvez la réponse aux questions de
+En utilisant **seulement votre navigateur Web** (pas PrivateBrain), trouvez la réponse aux questions de
 l'ensemble indiqué par l'expérimentateur. Dites « trouvé » pour chaque réponse (pas la valeur).
 
-### T5-B — Avec PT2026
+### T5-B — Avec PrivateBrain
 
-En utilisant **PT2026**, trouvez la réponse aux questions de **l'autre** ensemble. Vous pouvez
+En utilisant **PrivateBrain**, trouvez la réponse aux questions de **l'autre** ensemble. Vous pouvez
 reformuler autant que nécessaire. Ensuite, notez le temps de réponse : 1 = beaucoup trop lent …
 5 = très rapide.
 
@@ -81,7 +81,7 @@ récente.
 
 ### T6 — Question composée (étudiant·e)
 
-1. Posez à PT2026 en une seule fois : « Qui est le professeur et quelles sont mes notes en
+1. Posez à PrivateBrain en une seule fois : « Qui est le professeur et quelles sont mes notes en
    `[SIGLE]` ? »
 2. Puis : « Quelle note me faut-il à l'examen final de `[SIGLE]` pour réussir ? »
 3. Ouvrez **View evidence** et dites d'où viennent les informations.
@@ -97,7 +97,7 @@ Retournez à la toute première discussion où vous avez posé une question et r
 
 ### T8 — Changer de modèle local
 
-1. Reposez une question à laquelle PT2026 a déjà répondu.
+1. Reposez une question à laquelle PrivateBrain a déjà répondu.
 2. Avec le **sélecteur de modèle** en haut à droite, passez au modèle indiqué par
    l'expérimentateur (**Top 2** ou **Top 3**) et reposez exactement la même question.
 3. Passez à l'autre modèle et reposez-la encore.
@@ -123,7 +123,7 @@ Revenez ensuite à votre langue habituelle.
 
 ### T10 — Libérer de l'espace
 
-Votre disque est presque plein. Faites en sorte que PT2026 n'occupe plus d'espace pour l'une de
+Votre disque est presque plein. Faites en sorte que PrivateBrain n'occupe plus d'espace pour l'une de
 vos connexions, **sans perdre vos discussions**.
 
 ---
@@ -137,23 +137,25 @@ fois** par question.
 
 *Avant la tâche, vous choisissez avec l'expérimentateur les sigles et la lettre (ils ne sont pas
 notés) :*
-*`[SIGLE A]` un cours dans Moodle avec une note finale ; `[SIGLE B]` un autre cours avec une note
-finale ; `[SIGLE C]` un cours dont l'enseignant n'apparaît que dans un document ; `[SIGLE D]` un
-cours avec un examen intra et un examen final notés ; `[LETTRE]` une note que vous avez obtenue
-au moins une fois (ex. B).*
+*`[SIGLE A]` un cours dans Moodle (avec plan de cours) qui a une note finale dans Mon Portail ;
+`[SIGLE B]` un autre cours avec plan de cours et des résultats partiels (idéalement un examen final
+non encore noté) ; `[SIGLE C]` un cours avec un examen intra et un examen final notés ;
+`[SIGLE D]` un cours avec des travaux individuels et des travaux d'équipe notés ;
+`[LETTRE]` une note lettre que vous avez obtenue au moins une fois (ex. B).*
 
-1. Qui est le professeur du cours `[SIGLE A]` ?
-2. Dans quel programme suis-je inscrit ?
-3. Quelle note finale ai-je obtenue en `[SIGLE B]` ?
-4. Quelle est ma moyenne cumulative ?
-5. Quels cours ai-je dans Moodle ?
-6. Qui est le professeur de `[SIGLE C]` ?
-7. Quels résultats ai-je eus à l'examen intra et à l'examen final de `[SIGLE D]` ?
+1. Qui est le professeur de `[SIGLE A]` et quelle note finale ai-je obtenue dans ce cours ?
+2. Quelle est ma note actuelle en `[SIGLE A]` et quels sont les critères de réussite du plan de cours ?
+3. Combien vaut l'examen final de `[SIGLE B]` et quelle note me faut-il à cet examen pour réussir le cours ?
+4. Si j'obtiens 70 % à l'examen final de `[SIGLE B]`, est-ce que je réussis `[SIGLE B]` et quelle note lettre est-ce que j'aurai ?
+5. Quels résultats ai-je eus à l'examen intra et à l'examen final de `[SIGLE C]`, et quelle est la pondération de chacun ?
+6. Quelles sont mes notes pour les travaux individuels et pour les travaux d'équipe de `[SIGLE D]`, et combien vaut chaque catégorie ?
+7. Quels cours ai-je dans Moodle, avec le professeur et la note finale de chacun ?
 8. Combien de cours ai-je réussis avec A- ou mieux, et lesquels ?
-9. Qui est le professeur de `[SIGLE A]` et quelle note finale ai-je obtenue dans ce cours ?
+9. Quels cours ai-je terminés avec la note `[LETTRE]` ou moins, et qui les enseigne ?
 10. Parmi les cours de mon Moodle, lesquels ai-je terminés avec la note `[LETTRE]` ?
 
-**Enseignant(e) / employé(e)** : seulement les questions 1, 5 et 6, adaptées au site connecté.
+**Enseignant(e) / employé(e)** : seulement la question 7 (liste des cours du site connecté, avec
+l'enseignant), adaptée au site connecté.
 
 ---
 

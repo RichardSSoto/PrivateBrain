@@ -4,7 +4,7 @@
 
 Il n'y a pas de bonne réponse : vos critiques sont les plus utiles.
 
-1. Qu'avez-vous le plus apprécié dans PT2026 ?
+1. Qu'avez-vous le plus apprécié dans PrivateBrain ?
 2. Qu'est-ce qui a été le plus difficile ou le plus confus ?
 3. Comparé à chercher vous-même sur Moodle / Mon Portail, qu'avez-vous ressenti ?
 4. Avez-vous eu une réponse que vous ne croyiez pas, ou qui vous semblait fausse ? Qu'avez-vous

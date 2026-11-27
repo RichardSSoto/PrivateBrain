@@ -2,7 +2,7 @@
 
 [← Accueil](README.md)
 
-> **Titre du projet** : Évaluation de PT2026 Desktop, un assistant conversationnel local pour les
+> **Titre du projet** : Évaluation de PrivateBrain, un assistant conversationnel local pour les
 > comptes Web universitaires
 > **Responsable** : [Nom], étudiant(e), [programme], UQAM — [courriel]
 > **Supervision** : [Nom du superviseur], [département] — [courriel]

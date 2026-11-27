@@ -38,22 +38,21 @@ lus, dites-le simplement à l'expérimentateur ; ce n'est pas grave.
 
 ## Télécharger l'installateur
 
-Les installateurs sont dans la section **[Releases](https://github.com/RichardSSoto/Tessera/releases/latest)** de ce dépôt
+L'installateur est dans la section **[Releases](https://github.com/RichardSSoto/Tessera/releases/latest)** de ce dépôt
 (colonne de droite sur GitHub → *Releases* → *Assets*).
 
 | Système | Fichier à télécharger |
 |---|---|
-| Windows 10 / 11 (64 bits) | `Private Brain_<version>_x64-setup.exe` |
-| macOS (Apple Silicon : M1, M2, M3, M4) | `Private Brain_<version>_aarch64.dmg` |
-| macOS (Intel) | `Private Brain_<version>_x64.dmg` |
-| Linux (Ubuntu 22.04 ou équivalent) | `Private Brain_<version>_amd64.AppImage` ou `.deb` |
+| Windows 10 / 11 (64 bits) | `PrivateBrain_<version>_x64-setup.exe` (≈ 570 Mo) |
+
+Pour cette étude, **seule la version Windows est proposée**.
 
 Le fichier `SHA256SUMS.txt` permet de vérifier que le téléchargement n'a pas été altéré (voir
 [Installer](docs/01-installer.md#vérifier-le-téléchargement-facultatif)).
 
-**Configuration minimale** : 8 Go de mémoire (16 Go recommandés), environ **12 Go d'espace
-disque libre** (application ≈ 1 Go, les 3 modèles ≈ 8 Go), connexion Internet pour l'installation
-et la synchronisation.
+**Configuration minimale** : Windows 10 ou 11 (64 bits), 8 Go de mémoire (16 Go recommandés),
+environ **12 Go d'espace disque libre** (installateur ≈ 0,6 Go, application installée ≈ 1,1 Go,
+les 3 modèles ≈ 8 Go), connexion Internet pour l'installation et la synchronisation.
 
 ---
 
@@ -62,7 +61,7 @@ et la synchronisation.
 À consulter **après** la séance, ou si l'expérimentateur vous le propose.
 
 1. [Avant de commencer](docs/00-avant-de-commencer.md) — prérequis, ce qui reste sur votre ordinateur
-2. [Installer l'application](docs/01-installer.md) — Windows, macOS, Linux · **[vidéo Windows](docs/video/installation.mp4)**
+2. [Installer l'application](docs/01-installer.md) — Windows · **[vidéo Windows](docs/video/installation.mp4)**
 3. [Installer Ollama et les modèles](docs/02-ollama-et-modeles.md)
 4. [Premier démarrage](docs/03-premier-demarrage.md) — l'assistant de démarrage
 5. [Créer un espace et connecter vos sites](docs/04-espace-et-sites.md) — connexion pas à pas à

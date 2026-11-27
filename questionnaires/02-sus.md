@@ -2,7 +2,7 @@
 
 [← Questionnaires](README.md)
 
-Répondez à tous les énoncés à propos de **PT2026 Desktop**. En cas d'hésitation, choisissez 3.
+Répondez à tous les énoncés à propos de **PrivateBrain**. En cas d'hésitation, choisissez 3.
 
 1 = Pas du tout d'accord · 5 = Tout à fait d'accord
 

@@ -36,23 +36,36 @@ Si vous voulez vérifier vous-même ou supprimer le dossier à la main (applicat
 
 | Système | Dossier |
 |---|---|
-| Windows | `%APPDATA%\ca.uqam.pt2026.desktop\` |
-| macOS | `~/Library/Application Support/ca.uqam.pt2026.desktop/` |
-| Linux | `~/.local/share/ca.uqam.pt2026.desktop/` |
+| Windows | `%APPDATA%\app.privatebrain.desktop\` |
 
-Le dossier contient la base de données (`data\pt2026.db`), les documents téléchargés, les sessions
-de navigation (`data\browser-profiles`) et les journaux. Le journal `traza.log` contient le texte
-de vos questions : supprimez-le si vous ne gardez pas l'application.
+(Pour cette étude, seule la version Windows est proposée.)
+
+Le dossier contient la base de données (`data\pt2026.db` — le nom du fichier est resté le même),
+les documents téléchargés, les sessions de navigation (`data\browser-profiles`) et les journaux
+(`data\desktop.log`, `traza.log`…). Le journal `traza.log` contient le texte de vos questions :
+supprimez-le si vous ne gardez pas l'application.
+
+## Garder PrivateBrain actif en arrière-plan
+
+Par défaut, **fermer la fenêtre avec la croix ne ferme pas PrivateBrain** : l'application reste
+active en arrière-plan (icône près de l'horloge, environ 110 à 150 Mo de mémoire) afin de se
+rouvrir instantanément et de terminer une synchronisation ou une réponse en cours.
+
+- **Rouvrir** : clic sur l'icône de la zone de notification, ou **Ouvrir PrivateBrain**
+  (menu de l'icône, clic droit).
+- **Quitter complètement** : clic droit sur l'icône → **Quitter complètement**.
+- **Désactiver ce comportement** : **Accueil**, carte **Arrière-plan** → décochez **Garder
+  PrivateBrain actif en arrière-plan**. Fermer la fenêtre quittera alors l'application.
+
+**Avant de désinstaller ou de supprimer le dossier de données, quittez complètement
+l'application** (sinon des fichiers restent verrouillés).
 
 ## Désinstaller l'application
 
-Effacez d'abord vos données (ci-dessus) si vous le souhaitez, puis :
+Quittez d'abord PrivateBrain complètement (voir ci-dessus) et effacez vos données si vous le
+souhaitez, puis :
 
-- **Windows** : Paramètres → Applications → **PT2026 Desktop** → Désinstaller.
-- **macOS** : glissez **PT2026 Desktop** d'Applications vers la Corbeille, puis supprimez le
-  dossier de données indiqué plus haut.
-- **Linux** : supprimez l'AppImage, ou `sudo apt remove pt2026-desktop`, puis le dossier de
-  données.
+- **Windows** : Paramètres → Applications → **PrivateBrain** → Désinstaller.
 
 ## Désinstaller Ollama et les modèles (facultatif)
 
@@ -64,8 +77,7 @@ ollama rm llama3.2:3b
 ollama rm qwen2.5:1.5b
 ```
 
-Puis désinstallez Ollama comme toute autre application (Linux : voir
-<https://github.com/ollama/ollama/blob/main/docs/linux.md#uninstall>).
+Puis désinstallez Ollama comme toute autre application (Paramètres → Applications → **Ollama**).
 
 Si vous avez réglé `OLLAMA_KEEP_ALIVE` sous Windows, vous pouvez le retirer :
 `[Environment]::SetEnvironmentVariable("OLLAMA_KEEP_ALIVE", $null, "User")` dans PowerShell.

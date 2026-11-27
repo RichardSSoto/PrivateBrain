@@ -10,7 +10,7 @@ d'utilisateur, nom de machine ni adresse réseau.
 |---|---|
 | Processeur, cœurs, mémoire totale et libre, carte graphique et sa mémoire, type de disque, espace libre | Ressources disponibles pour le modèle |
 | Secteur / batterie, mode d'énergie, version du système | La batterie et le mode économie ralentissent fortement le modèle |
-| Pour chacun des 3 modèles : temps de chargement, vitesse de génération, temps d'une réponse courte, répartition carte graphique / processeur | Mesure de vitesse indépendante de PT2026 |
+| Pour chacun des 3 modèles : temps de chargement, vitesse de génération, temps d'une réponse courte, répartition carte graphique / processeur | Mesure de vitesse indépendante de PrivateBrain |
 
 ## Windows
 
@@ -31,10 +31,9 @@ Options : `-SkipBenchmark` (matériel seulement, sans mesurer les modèles) ;
 Le script ([study-hw-snapshot.ps1](study-hw-snapshot.ps1)) ne fait que lire des informations du
 système et interroger Ollama sur `127.0.0.1` ; vous pouvez le lire avant de le lancer.
 
-## macOS et Linux
+## Sans le script
 
-Le script n'existe que pour Windows. L'expérimentateur remplira la fiche avec vous à partir de :
-
-- **macOS** : menu  → **À propos de ce Mac** (puce, mémoire) ;
-- **Linux** : `lscpu`, `free -h`, `lspci | grep -i vga` ;
-- et, pour les deux, `ollama ps` juste après une question (colonne **PROCESSOR**).
+Si le script ne peut pas être lancé, l'expérimentateur remplira la fiche avec vous à partir de
+**Paramètres → Système → À propos** (processeur, mémoire), du **Gestionnaire des tâches →
+Performance** (carte graphique) et de `ollama ps` juste après une question (colonne
+**PROCESSOR**).

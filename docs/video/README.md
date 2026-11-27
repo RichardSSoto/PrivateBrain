@@ -1,6 +1,7 @@
 # Vidéo — installation (Windows)
 
-Guide vidéo du pas-à-pas d'installation de **PrivateBrain** (PT2026 Desktop) sous Windows.
+Guide vidéo du pas-à-pas d'installation de **PrivateBrain** sous Windows. Les images ont été enregistrées avec une version précédente : le nom du
+fichier d'installation peut différer (`PrivateBrain_<version>_x64-setup.exe`), les étapes sont les mêmes.
 
 ## Regarder la vidéo
 

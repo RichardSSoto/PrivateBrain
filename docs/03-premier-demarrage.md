@@ -7,7 +7,7 @@ cliquez sur **Plus tard**. La suite (votre premier site) fait partie du test.
 
 ## L'assistant de démarrage
 
-Ouvrez **PT2026 Desktop**. L'assistant s'affiche (« Étape 1 sur 6 »).
+Ouvrez **PrivateBrain**. L'assistant s'affiche (« Étape 1 sur 6 »).
 
 | Étape | Écran | Que faire avant la séance |
 |---|---|---|

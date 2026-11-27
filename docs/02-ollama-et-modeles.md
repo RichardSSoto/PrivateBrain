@@ -3,7 +3,7 @@
 [← Installer l'application](01-installer.md) · Suivant : [Premier démarrage →](03-premier-demarrage.md)
 
 **Ollama** est le moteur gratuit qui fait tourner le modèle d'IA **sur votre ordinateur**. Sans
-lui, PT2026 ne peut pas rédiger de réponses. Une fois les modèles téléchargés, il n'a plus besoin
+lui, PrivateBrain ne peut pas rédiger de réponses. Une fois les modèles téléchargés, il n'a plus besoin
 d'Internet.
 
 L'étude utilise **3 modèles**, classés du plus complet au plus léger :
@@ -19,14 +19,10 @@ Wi-Fi.
 
 ## Étape 1 — Installer Ollama
 
-1. Allez sur **<https://ollama.com/download>** et choisissez votre système.
-2. Installez-le :
-   - **Windows** : lancez `OllamaSetup.exe`. Ollama démarre tout seul et une icône de lama
-     apparaît près de l'horloge.
-   - **macOS** : ouvrez le `.zip`, glissez **Ollama** dans Applications, puis ouvrez-le une fois.
-   - **Linux** : dans un terminal, `curl -fsSL https://ollama.com/install.sh | sh`.
-3. Vérifiez qu'il fonctionne : ouvrez un terminal (Windows : **PowerShell** ; macOS / Linux :
-   **Terminal**) et tapez :
+1. Allez sur **<https://ollama.com/download>** et choisissez **Windows**.
+2. Lancez `OllamaSetup.exe`. Ollama démarre tout seul et une icône de lama apparaît près de
+   l'horloge.
+3. Vérifiez qu'il fonctionne : ouvrez **PowerShell** et tapez :
 
    ```bash
    ollama --version
@@ -63,7 +59,7 @@ Les 3 modèles doivent apparaître.
 Par défaut, Ollama décharge le modèle après 5 minutes sans question ; la question suivante attend
 alors 10 à 30 secondes. Pour l'éviter pendant la séance, demandez-lui de le garder 30 minutes :
 
-**Windows (PowerShell)**
+Dans **PowerShell** :
 
 ```powershell
 setx OLLAMA_KEEP_ALIVE 30m
@@ -71,33 +67,6 @@ setx OLLAMA_KEEP_ALIVE 30m
 
 Puis quittez Ollama (clic droit sur l'icône du lama près de l'horloge → **Quit Ollama**) et
 relancez-le depuis le menu Démarrer.
-
-**macOS (Terminal)**
-
-```bash
-launchctl setenv OLLAMA_KEEP_ALIVE 30m
-```
-
-Puis quittez Ollama (icône du lama dans la barre de menus → **Quit Ollama**) et rouvrez-le. Ce
-réglage dure jusqu'au prochain redémarrage du Mac : refaites-le le jour de la séance si vous avez
-redémarré.
-
-**Linux (service systemd)**
-
-```bash
-sudo systemctl edit ollama
-```
-
-Ajoutez ces deux lignes, enregistrez, puis redémarrez le service :
-
-```ini
-[Service]
-Environment="OLLAMA_KEEP_ALIVE=30m"
-```
-
-```bash
-sudo systemctl restart ollama
-```
 
 ## Étape 4 — Petit test (facultatif)
 

@@ -17,30 +17,29 @@
 
 ## Exemples et forme de réponse attendue
 
-Ces questions ont été validées sur un jeu de données réel avant l'étude. Les valeurs ci-dessous
-sont des **exemples fictifs** : votre réponse contiendra vos propres données.
+Les valeurs ci-dessous sont des **exemples fictifs** : votre réponse contiendra vos propres
+données. Les questions 7 à 10 portent sur **tous** vos cours (Moodle et Mon Portail).
 
-| Type | Question (exemple) | Forme de la réponse |
+| T11 | Question (exemple) | Forme de la réponse |
 |---|---|---|
-| Enseignant | Qui est le professeur du cours INF1120 ? | « L'enseignant·e de INF1120 est [Nom, Prénom]. » + source Moodle |
-| Programme | Dans quel programme suis-je inscrit ? | « Tu es inscrit·e au programme [nom du programme] ([code]). » |
-| Note finale | Quelle note finale ai-je obtenue en INF2120 ? | La note lettre (ex. **B+**) |
-| Moyenne | Quelle est ma moyenne cumulative ? | « Ta moyenne cumulative officielle est [x,xx] / 4,3. » |
-| Liste de cours | Quels cours ai-je dans Moodle ? | Tableau des cours Moodle : titre, groupe, crédits, enseignant |
-| Enseignant dans un document | Qui est le professeur de INF3135 ? | « D'après le document « [nom du fichier] », l'enseignant·e de INF3135 est [Nom]. » (le document peut dater d'un ancien trimestre) |
-| Deux évaluations | Quels résultats ai-je eus à l'examen intra et à l'examen final de INF2120 ? | Les **deux** résultats (ex. « Examen intra : 15/25 » et « Examen final : 19/25 ») |
-| Filtre + comptage | Combien de cours ai-je réussis avec A- ou mieux, et lesquels ? | « [n] cours avec A- ou mieux » + la liste |
-| Composée, 2 sites | Qui est le professeur de INF1120 et quelle note finale ai-je obtenue dans ce cours ? | La note (Mon Portail) **et** l'enseignant (Moodle) |
-| Croisement | Parmi les cours de mon Moodle, lesquels ai-je terminés avec la note B ? | « [n] cours avec note B » + la liste |
-| Pondération | Combien vaut l'examen final de INF1120 ? | « L'examen final (INF1120) vaut [x] % de la note finale. » |
-| Note nécessaire | Quelle note me faut-il à l'examen final de INF1120 pour réussir ? | La note minimale à obtenir, avec le calcul |
+| 1 | Qui est le professeur de INF1120 et quelle note finale ai-je obtenue dans ce cours ? | L'enseignant (Moodle) **et** la note lettre (Mon Portail) |
+| 2 | Quelle est ma note actuelle en INF1120 et quels sont les critères de réussite du plan de cours ? | La note actuelle (%) **et** les critères du plan (ex. minimum aux examens, aux travaux, global) |
+| 3 | Combien vaut l'examen final de INF2120 et quelle note me faut-il à cet examen pour réussir le cours ? | La pondération (ex. 25 %) **et** la note minimale à obtenir, avec le calcul |
+| 4 | Si j'obtiens 70 % à l'examen final de INF2120, est-ce que je réussis INF2120 et quelle note lettre est-ce que j'aurai ? | Verdict (réussi / échoué), pourcentage final projeté et note lettre |
+| 5 | Quels résultats ai-je eus à l'examen intra et à l'examen final de INF3135, et quelle est la pondération de chacun ? | Les **deux** résultats (ex. « Examen intra : 15/25 », « Examen final : 19/25 ») **et** leur pondération |
+| 6 | Quelles sont mes notes pour les travaux individuels et pour les travaux d'équipe de INF4170, et combien vaut chaque catégorie ? | Deux groupes de notes (individuel / équipe) avec la valeur de chaque catégorie dans la note finale |
+| 7 | Quels cours ai-je dans Moodle, avec le professeur et la note finale de chacun ? | Liste des cours Moodle : sigle, titre, **note lettre**, enseignant |
+| 8 | Combien de cours ai-je réussis avec A- ou mieux, et lesquels ? | « [n] cours avec A- ou mieux (sur [m] avec une note finale) » + la liste |
+| 9 | Quels cours ai-je terminés avec la note B ou moins, et qui les enseigne ? | « [n] cours avec B ou moins » + la liste, avec l'enseignant de chaque cours |
+| 10 | Parmi les cours de mon Moodle, lesquels ai-je terminés avec la note B ? | « [n] cours avec la note B parmi tes cours Moodle » + la liste |
 
 ## Autres formulations à essayer
 
 | Type | Variantes |
 |---|---|
-| Enseignant | Qui enseigne INF1120 ? · Quel est l'enseignant de INF1120 ? |
-| Note | Quelle est ma note en INF2120 ? · Quelle cote ai-je eue en INF2120 ? |
+| Enseignant | Qui est le professeur du cours INF1120 ? · Qui enseigne INF1120 ? |
+| Note | Quelle est ma note en INF2120 ? · Quelle note finale ai-je obtenue en INF2120 ? |
+| Nombre de cours | Combien de cours ai-je ? (total Moodle + Mon Portail) · Combien de cours ai-je dans Moodle ? |
 | Évaluations | Quelle note ai-je eue à l'examen intra de INF2120 ? · Quels sont mes résultats au laboratoire et au projet de INF3135 ? |
 | Filtre par note | Quels cours ai-je terminés avec au moins B+ ? · Quels cours ai-je eus avec B ou moins ? |
 | Site nommé | Quels cours ai-je dans Mon Portail ? · Dans Moodle, qui est le professeur de INF1120 ? |
@@ -53,5 +52,5 @@ sont des **exemples fictifs** : votre réponse contiendra vos propres données.
   liste, il ne doit rien **manquer** et rien n'être **en trop**.
 - La réponse contient-elle des chiffres ou des faits que vous **n'avez pas demandés** ? S'ils sont
   faux, la réponse est *partielle* ou *fausse*, même si l'information demandée est juste.
-- Si PT2026 dit ne pas savoir alors que l'information existe sur le site : *pas de réponse*. S'il
+- Si PrivateBrain dit ne pas savoir alors que l'information existe sur le site : *pas de réponse*. S'il
   **invente** une explication (comme « le cours a été annulé ») : *fausse*.
