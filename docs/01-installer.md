@@ -6,7 +6,7 @@
 
 Regardez le pas-à-pas avant ou pendant l'installation :
 
-**[▶ Vidéo d'installation](video/installation.mp4)** · [Captures étape par étape](video/README.md)
+**[▶ Vidéo d'installation](https://github.com/RichardSSoto/PrivateBrain/releases/download/v0.1.1/installation.mp4)** · [Captures étape par étape](video/README.md)
 
 > La vidéo et les captures ont été enregistrées avec une version précédente : le nom de l'application
 > (« PrivateBrain ») et celui du fichier d'installation peuvent différer légèrement, les étapes

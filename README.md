@@ -26,7 +26,7 @@ L’objectif de cette évaluation est de recueillir vos impressions sur le fonct
 
 | Quand | Quoi | Durée | Documents |
 |---|---|---|---|
-| **1. Avant la séance** (chez vous) | Lire l'information et le consentement, installer l'application, installer Ollama et les 3 modèles, faire les 3 premières étapes de l'assistant de démarrage | 5 à 10 min (surtout du téléchargement) | [Avant de commencer](docs/00-avant-de-commencer.md) · [Installer](docs/01-installer.md) · **[Vidéo d'installation](docs/video/installation.mp4)** · [Ollama et modèles](docs/02-ollama-et-modeles.md) · [Premier démarrage](docs/03-premier-demarrage.md) |
+| **1. Avant la séance** (chez vous) | Lire l'information et le consentement, installer l'application, installer Ollama et les 3 modèles, faire les 3 premières étapes de l'assistant de démarrage | 5 à 10 min (surtout du téléchargement) | [Avant de commencer](docs/00-avant-de-commencer.md) · [Installer](docs/01-installer.md) · **[Vidéo d'installation](https://github.com/RichardSSoto/PrivateBrain/releases/download/v0.1.1/installation.mp4)** · [Ollama et modèles](docs/02-ollama-et-modeles.md) · [Premier démarrage](docs/03-premier-demarrage.md) |
 | **2. Pendant la séance** (avec un membre de l'équipe) | Créer votre espace, connecter vos sites, poser des questions, remplir les questionnaires | 10 à 15 min | Fiches remises pendant la séance : [fiches de tâches](test/fiches-taches.md), [aide-mémoire](test/aide-memoire.md) · Réponses : [formulaire en ligne](https://forms.cloud.microsoft/r/T62wfEBdgc) |
 | **3. Après la séance** | Garder l'application ou l'effacer, désinstaller si vous le souhaitez | 5 min | [Guides de référence](#guides-de-référence) · [Après le test](docs/06-apres-le-test.md) |
 
@@ -61,7 +61,7 @@ les 3 modèles ≈ 8 Go), connexion Internet pour l'installation et la synchroni
 À consulter **après** la séance, ou si l'expérimentateur vous le propose.
 
 1. [Avant de commencer](docs/00-avant-de-commencer.md) — prérequis, ce qui reste sur votre ordinateur
-2. [Installer l'application](docs/01-installer.md) — Windows · **[vidéo Windows](docs/video/installation.mp4)**
+2. [Installer l'application](docs/01-installer.md) — Windows · **[vidéo Windows](https://github.com/RichardSSoto/PrivateBrain/releases/download/v0.1.1/installation.mp4)**
 3. [Installer Ollama et les modèles](docs/02-ollama-et-modeles.md)
 4. [Premier démarrage](docs/03-premier-demarrage.md) — l'assistant de démarrage
 5. [Créer un espace et connecter vos sites](docs/04-espace-et-sites.md) — connexion pas à pas à
