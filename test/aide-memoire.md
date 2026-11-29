@@ -46,11 +46,10 @@ données. Les questions 7 à 10 portent sur **tous** vos cours (Moodle et Mon Po
 | Dossier académique | Quel est le statut de mon programme ? · Combien de crédits me reste-t-il ? |
 | Autre langue (T9) | *Who teaches INF1120?* · *What is my cumulative GPA?* · *¿Quién es el profesor de INF1120?* · *¿En qué programa estoy inscrito?* |
 
-## Que vérifier après chaque réponse
+## Après chaque réponse
 
-- Le **nom**, la **note** ou la **liste** correspondent-ils à Moodle ou à Mon Portail ? Pour une
-  liste, il ne doit rien **manquer** et rien n'être **en trop**.
-- La réponse contient-elle des chiffres ou des faits que vous **n'avez pas demandés** ? S'ils sont
-  faux, la réponse est *partielle* ou *fausse*, même si l'information demandée est juste.
-- Si PrivateBrain dit ne pas savoir alors que l'information existe sur le site : *pas de réponse*. S'il
-  **invente** une explication (comme « le cours a été annulé ») : *fausse*.
+Vous n'avez pas à vérifier vous-même la réponse : dites « suivante », et l'expérimentateur la
+vérifie avec vous sur l'écran. Vous pouvez reformuler **une seule fois** par question.
+
+Si PrivateBrain vous semble inexact, dites-le à l'expérimentateur : c'est une information utile
+pour l'évaluation.

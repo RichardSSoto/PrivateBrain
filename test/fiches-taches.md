@@ -1,20 +1,16 @@
 # Fiches de tâches
 
-[← Accueil](../README.md)
+[← Accueil](../README.md) · Protocole : [protocole-experimental.md](protocole-experimental.md)
 
-> **Ne lisez pas ces fiches avant la séance.** L'expérimentateur vous les remet une à une. Le
-> chronomètre démarre quand vous avez fini de lire la fiche ; dites « **terminé** » quand c'est
-> fait. Si vous êtes bloqué, dites-le : ce n'est jamais un échec de votre part.
+> **Ne lisez pas ces fiches avant la séance.** L'expérimentateur vous les remet une à une et
+> chronomètre les tâches. Dites « **terminé** » quand vous avez fini, ou « **je ne sais pas** » si
+> vous êtes bloqué. Ce n'est jamais un échec de votre part.
+>
+> **Vous n'avez pas à juger vous-même si une réponse est juste.** L'expérimentateur vérifie les
+> réponses avec vous, sur l'écran.
 
-**Pour vérifier une réponse**, comparez-la avec Moodle ou Mon Portail et dites l'un de ces mots
-(vous n'avez **pas** à dire la valeur) :
-
-| Mot | Sens |
-|---|---|
-| **correcte** | Juste et complète |
-| **partielle** | Incomplète ou imprécise, ou contient des choses fausses non demandées |
-| **fausse** | Information erronée, ou explication inventée |
-| **pas de réponse** | L'application dit ne pas savoir, alors que l'information existe |
+**Règle commune** : vous pouvez reformuler **une seule fois** chaque question. Les reformulations
+sont comptées.
 
 ---
 
@@ -37,7 +33,8 @@ synchronisation.
 **Employé(e)** : dans cet espace, connectez le site suivant : ____________ (choisissez « Autre
 site »), puis lancez la synchronisation.
 
-*L'expérimentateur regarde ailleurs pendant que vous saisissez vos identifiants.*
+*L'expérimentateur regarde ailleurs pendant que vous saisissez vos identifiants. Vous ne lui
+communiquez jamais votre mot de passe.*
 
 ---
 
@@ -57,21 +54,23 @@ autre cours).
 
 ### T5-A — Sans l'outil
 
-En utilisant **seulement votre navigateur Web** (pas PrivateBrain), trouvez la réponse aux questions de
-l'ensemble indiqué par l'expérimentateur. Dites « trouvé » pour chaque réponse (pas la valeur).
+En utilisant **seulement votre navigateur Web** (pas PrivateBrain), trouvez la réponse aux questions
+de l'ensemble indiqué par l'expérimentateur. Dites « trouvé » ou « je ne sais pas » pour chaque
+question. L'expérimentateur note les réponses.
 
 ### T5-B — Avec PrivateBrain
 
-En utilisant **PrivateBrain**, trouvez la réponse aux questions de **l'autre** ensemble. Vous pouvez
-reformuler autant que nécessaire. Ensuite, notez le temps de réponse : 1 = beaucoup trop lent …
-5 = très rapide.
+En utilisant **PrivateBrain**, trouvez la réponse aux questions de **l'autre** ensemble. Vous
+pouvez reformuler **une seule fois** par question. Ensuite, notez le temps de réponse de
+PrivateBrain : 1 = beaucoup trop lent … 5 = très rapide.
 
 | Ensemble | Q1 | Q2 | Q3 |
 |---|---|---|---|
 | **X** | Combien de cours ai-je ce trimestre (ou au dernier trimestre) ? | Quelle est ma note dans le cours `[SIGLE 1]` ? | Qui enseigne le cours `[SIGLE 1]` ? |
 | **Y** | Quels sont mes cours actuels (liste) ? | Quelle est ma note globale dans le cours `[SIGLE 2]` ? | Que contient le plan de cours de `[SIGLE 2]` (évaluations et pondérations) ? |
 
-*Vous choisissez `[SIGLE 1]` et `[SIGLE 2]` parmi vos cours avant la tâche.*
+*Vous choisissez `[SIGLE 1]` et `[SIGLE 2]` parmi vos cours avant la tâche. Les deux ensembles
+ont la même structure et la même difficulté.*
 
 **Enseignant(e)** : annonces récentes d'un cours ; date d'une remise ; documents disponibles dans
 une section. **Employé(e)** : trouver un document précis ; résumer une page ; la nouveauté la plus
@@ -97,12 +96,11 @@ Retournez à la toute première discussion où vous avez posé une question et r
 
 ### T8 — Changer de modèle local
 
-1. Reposez une question à laquelle PrivateBrain a déjà répondu.
-2. Avec le **sélecteur de modèle** en haut à droite, passez au modèle indiqué par
-   l'expérimentateur (**Top 2** ou **Top 3**) et reposez exactement la même question.
-3. Passez à l'autre modèle et reposez-la encore.
-4. Pour chaque modèle, donnez une note de **rapidité** et de **qualité** de 1 à 5.
-5. Choisissez enfin le modèle que vous préférez.
+L'expérimentateur vous indique l'ordre des trois modèles. Pour chacun, dans cet ordre :
+
+1. Sélectionnez le modèle dans le **sélecteur de modèle** (en haut à droite).
+2. Posez exactement la même question, que l'expérimentateur vous indique.
+3. Donnez une note de **rapidité** et de **qualité** de 1 à 5.
 
 | Modèle | Rapidité (1–5) | Qualité (1–5) |
 |---|---|---|
@@ -114,26 +112,28 @@ Modèle préféré : ______ Pourquoi : ______________________
 
 ---
 
-### T9 — Langue
+### T9 — Langues
 
-Passez l'interface en anglais (ou en espagnol), puis posez une question dans cette langue.
-Revenez ensuite à votre langue habituelle.
+Pour chacune des trois langues, dans l'ordre indiqué par l'expérimentateur :
+
+1. Changez la langue de l'interface (**Réglages → Langue**).
+2. Posez la question que l'expérimentateur vous indique, dans cette langue.
+3. Revenez ensuite à votre langue habituelle.
 
 ---
 
 ### T10 — Libérer de l'espace
 
 Votre disque est presque plein. Faites en sorte que PrivateBrain n'occupe plus d'espace pour l'une de
-vos connexions, **sans perdre vos discussions**.
+vos connexions, **sans perdre vos discussions**. Dites « terminé » quand c'est fait.
 
 ---
 
 ### T11 — Dix questions (étudiant·e)
 
 Créez une nouvelle discussion et posez-y les questions suivantes, **dans l'ordre**, sans changer
-de discussion ni choisir de site. Après chaque réponse, vérifiez-la sur Moodle ou Mon Portail et
-dites : *correcte*, *partielle*, *fausse* ou *pas de réponse*. Vous pouvez reformuler **une seule
-fois** par question.
+de discussion ni choisir de site. Après chaque réponse, dites « suivante » : l'expérimentateur
+vérifie la réponse avec vous. Vous pouvez reformuler **une seule fois** par question.
 
 *Avant la tâche, vous choisissez avec l'expérimentateur les sigles et la lettre (ils ne sont pas
 notés) :*
@@ -162,8 +162,8 @@ l'enseignant), adaptée au site connecté.
 ### T12 — Conversation sur un cours (étudiant·e)
 
 Créez une nouvelle discussion et envoyez ces messages **dans l'ordre**. **Ne répétez pas le
-sigle** après le premier message. Après chaque réponse, vérifiez-la sur Moodle (plan de cours) ou
-Mon Portail et dites : *correcte*, *partielle*, *fausse* ou *pas de réponse*.
+sigle** après le premier message. Après chaque réponse, dites « suivante » : l'expérimentateur
+vérifie la réponse avec vous. Vous pouvez reformuler **une seule fois** par message.
 
 *`[SIGLE E]` : un cours dont le plan de cours est dans Moodle et qui a des résultats par
 évaluation dans Mon Portail.*
@@ -175,5 +175,20 @@ Mon Portail et dites : *correcte*, *partielle*, *fausse* ou *pas de réponse*.
 
 ---
 
+### T13 — Nouveautés (environnement contrôlé)
+
+*Cette tâche n'utilise pas vos comptes UQAM. Elle utilise une source de démonstration préparée par
+l'expérimentateur, dont les changements sont connus. Elle évalue la fonctionnalité dans un
+environnement contrôlé.*
+
+Vous revenez dans votre espace de démonstration « `[NOM DE L'ESPACE DE DÉMONSTRATION]` » après
+plusieurs jours d'absence. L'expérimentateur vous indique la date de votre dernière visite.
+
+1. Consultez les nouveautés proposées par PrivateBrain (section **À ne pas manquer**).
+2. Identifiez les informations qui ont été **ajoutées ou modifiées** depuis votre dernière visite.
+3. Dites « terminé ». L'expérimentateur vérifie avec vous.
+
+---
+
 Fin des tâches. Merci ! Il reste les questionnaires, à remplir dans le
-**[formulaire en ligne](https://www.form-test.com)**, et un court entretien.
+**[formulaire en ligne](https://forms.cloud.microsoft/r/T62wfEBdgc)**, et un court entretien.

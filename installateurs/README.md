@@ -3,7 +3,7 @@
 Les installateurs **ne sont pas** dans ce dossier : ils sont trop volumineux pour un dépôt Git
 (l'installateur Windows fait environ 570 Mo ; GitHub refuse les fichiers de plus de 100 Mo).
 
-👉 Téléchargez-les dans **[Releases](https://github.com/RichardSSoto/Tessera/releases/latest)**,
+👉 Téléchargez-les dans **[Releases](https://github.com/RichardSSoto/PrivateBrain/releases/latest)**,
 puis suivez [Installer l'application](../docs/01-installer.md).
 
 ---

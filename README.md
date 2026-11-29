@@ -38,7 +38,7 @@ lus, dites-le simplement à l'expérimentateur ; ce n'est pas grave.
 
 ## Télécharger l'installateur
 
-L'installateur est dans la section **[Releases](https://github.com/RichardSSoto/Tessera/releases/latest)** de ce dépôt
+L'installateur est dans la section **[Releases](https://github.com/RichardSSoto/PrivateBrain/releases/latest)** de ce dépôt
 (colonne de droite sur GitHub → *Releases* → *Assets*).
 
 | Système | Fichier à télécharger |
@@ -83,6 +83,7 @@ final se fait à l'oral.
 ## Documents de l'étude
 
 - [Information et consentement](consentement.md)
+- [Protocole expérimental](test/protocole-experimental.md) et [plan d'analyse](test/plan-analyse.md)
 - [Fiches de tâches](test/fiches-taches.md) et [aide-mémoire](test/aide-memoire.md)
 - Questionnaires : [profil](questionnaires/01-profil.md) · [SUS](questionnaires/02-sus.md) ·
   [fonctionnalités](questionnaires/03-fonctionnalites.md) ·
@@ -95,8 +96,12 @@ final se fait à l'oral.
 
 - Vous saisissez **vous-même** vos identifiants dans la fenêtre de connexion officielle
   (Microsoft / UQAM). L'expérimentateur ne les voit pas et ne les note pas.
-- Nous ne notons **aucune** de vos notes ni aucun contenu personnel : seulement le temps, la
-  réussite des tâches et vos réponses aux questionnaires, sous un code anonyme (ex. `P07`).
+- Pour vérifier une réponse, l'expérimentateur consulte avec vous la page correspondante, sans
+  noter de valeur de note ni de contenu personnel. Nous notons le temps, la réussite des tâches,
+  le verdict de chaque réponse et vos réponses aux questionnaires, sous un code participant
+  (ex. `P07`), qui est un pseudonyme et non un nom.
+- Les extraits de réponses nécessaires à la double évaluation sont conservés seulement le temps
+  de l'évaluation, puis supprimés. Détails dans le [consentement](consentement.md).
 - Ce que l'application télécharge reste dans un dossier de votre ordinateur. Vous pouvez tout
   effacer en un clic à la fin ([Après le test](docs/06-apres-le-test.md)).
 - Vous pouvez arrêter à tout moment, sans justification.

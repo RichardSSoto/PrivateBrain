@@ -12,7 +12,7 @@ Regardez le pas-à-pas avant ou pendant l'installation :
 > (« PrivateBrain ») et celui du fichier d'installation peuvent différer légèrement, les étapes
 > restent les mêmes.
 
-Téléchargez le fichier dans **[Releases](https://github.com/RichardSSoto/Tessera/releases/latest)** (section
+Téléchargez le fichier dans **[Releases](https://github.com/RichardSSoto/PrivateBrain/releases/latest)** (section
 *Assets*).
 
 | Système | Fichier |

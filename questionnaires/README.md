@@ -4,7 +4,7 @@
 
 ## Répondre
 
-**Formulaire en ligne : [https://www.form-test.com](https://www.form-test.com)**
+**Formulaire en ligne : [Formulaire Microsoft Forms](https://forms.cloud.microsoft/r/T62wfEBdgc)**
 
 Toutes les questions des questionnaires 1 à 4 s'y trouvent. Indiquez votre **code participant**
 (ex. `P07`) quand il est demandé. Les versions ci-dessous servent seulement à consulter les
