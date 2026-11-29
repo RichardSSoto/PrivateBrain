@@ -5,7 +5,7 @@ fichier d'installation peut différer (`PrivateBrain_<version>_x64-setup.exe`), 
 
 ## Regarder la vidéo
 
-**[▶ Télécharger installation.mp4](https://github.com/RichardSSoto/PrivateBrain/releases/download/v0.1.1/installation.mp4)** (~175 Mo)
+**[▶ Télécharger installation.mp4](https://github.com/RichardSSoto/PrivateBrain/releases/download/v0.1.1/installation.mp4)** (~56 Mo)
 
 Le lien télécharge directement le fichier. La vidéo est publiée comme pièce jointe de la version
 [v0.1.1](https://github.com/RichardSSoto/PrivateBrain/releases/tag/v0.1.1), à côté de l'installateur.
